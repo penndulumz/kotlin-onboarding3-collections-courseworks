@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="TermsProjectSettings">
+    <currentTermsLanguage>en</currentTermsLanguage>
+    <terms>
+      <map>
+        <entry key="en">
+          <value>
+            <map>
+              <entry key="37061867">
+                <value>
+                  <list>
+                    <Term value="terminal" definition="A function that triggers the execution of all operations in a sequence pipeline." />
+                    <Term value="toList" definition="A function that collects sequence elements into a list, forcing sequence evaluation." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="89262588">
+                <value>
+                  <list>
+                    <Term value="constructor" definition="A special function used to create and initialize an object or class instance." />
+                    <Term value="import" definition="A statement that allows you to use classes or functions from other packages or libraries." />
+                    <Term value="mutable" definition="A property of an object or collection that allows its contents to be changed after creation." />
+                    <Term value="reassign" definition="To assign a new value to an existing variable, replacing its previous value." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="243404087">
+                <value>
+                  <list>
+                    <Term value="dictionaries" definition="A data structure that stores key-value pairs, where each key maps to a value." />
+                    <Term value="builders" definition="Special functions or patterns used to create and initialize complex objects or collections." />
+                    <Term value="singleton" definition="A design pattern ensuring a class has only one instance throughout the program." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="296455338">
+                <value>
+                  <list>
+                    <Term value="predicate" definition="A function that returns true or false for a given input, often used for filtering or searching." />
+                    <Term value="context" definition="An environment or scope in which code is executed, affecting variable access and behavior." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="340395571">
+                <value>
+                  <list>
+                    <Term value="API" definition="A set of functions and protocols for interacting with software components or services." />
+                    <Term value="instances" definition="A specific object created from a class, containing real values instead of definitions." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="395829993">
+                <value>
+                  <list>
+                    <Term value="function" definition="A reusable block of code that performs a specific task and can be called by name." />
+                    <Term value="class" definition="A blueprint for creating objects, defining properties and behavior in object-oriented programming." />
+                    <Term value="package" definition="A namespace that organizes related classes and functions into a single module." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="426992928">
+                <value>
+                  <list>
+                    <Term value="sequence" definition="A sequence is a lazily evaluated collection, generating elements on demand instead of storing them all." />
+                    <Term value="enum class" definition="A special class in Kotlin used to define a set of constant values." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="437248457">
+                <value>
+                  <list>
+                    <Term value="mutable list" definition="A list whose elements can be changed, added, or removed after creation." />
+                    <Term value="object" definition="A singleton instance of a class; used for creating singletons in Kotlin." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="445091129">
+                <value>
+                  <list>
+                    <Term value="List" definition="An ordered collection that can contain duplicate elements and allows indexed access." />
+                    <Term value="Set" definition="An unordered collection of unique elements, with no duplicates allowed." />
+                    <Term value="Map" definition="A collection of key-value pairs, where each key is unique." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="587507927">
+                <value>
+                  <list>
+                    <Term value="package" definition="A namespace that organizes classes and functions, helping avoid name conflicts in large projects." />
+                    <Term value="null" definition="A special value representing the absence of a value or object." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="592412334">
+                <value>
+                  <list>
+                    <Term value="read-only" definition="A property or field that cannot be modified after initialization." />
+                    <Term value="field" definition="A variable that belongs to a class or object, used to store data." />
+                    <Term value="collection" definition="A data structure that holds multiple elements, such as lists or sets." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="594681065">
+                <value>
+                  <list>
+                    <Term value="Collection" definition="A Kotlin interface representing a group of elements, such as lists or sets." />
+                    <Term value="List" definition="An ordered collection in Kotlin that allows duplicate elements." />
+                    <Term value="Set" definition="A collection in Kotlin that contains no duplicate elements." />
+                    <Term value="map" definition="A collection of key-value pairs in Kotlin, where each key is unique." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="621012111">
+                <value>
+                  <list>
+                    <Term value="lazy computing" definition="A computation strategy where values are produced only when needed, not in advance." />
+                    <Term value="iterating" definition="The process of repeatedly accessing elements in a collection, usually one at a time." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="658525849">
+                <value>
+                  <list>
+                    <Term value="package" definition="A namespace that organizes classes and functions in Kotlin or Java projects." />
+                    <Term value="function" definition="A reusable block of code that performs a specific task and can return a value." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="813058051">
+                <value>
+                  <list>
+                    <Term value="main" definition="The entry point function in Kotlin applications; program execution starts from here." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="841987114">
+                <value>
+                  <list>
+                    <Term value="function" definition="A named block of code that performs a specific task and can be called from elsewhere." />
+                    <Term value="browser" definition="A software application used to access and view websites on the internet." />
+                    <Term value="caches" definition="Temporary storage used to speed up repeated access to data, often web content or resources." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="925116856">
+                <value>
+                  <list>
+                    <Term value="API" definition="A set of classes and functions that define how software components interact." />
+                    <Term value="interfaces" definition="A Kotlin construct that defines methods without implementation, to be implemented by classes." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="936355897">
+                <value>
+                  <list>
+                    <Term value="client-server architecture" definition="A system design where client devices communicate with a central server to exchange data or perform tasks." />
+                    <Term value="handlers" definition="A function or method designed to process specific events or user actions in an application." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="937636138">
+                <value>
+                  <list>
+                    <Term value="enum" definition="A special class representing a fixed set of constants in Kotlin." />
+                    <Term value="entries" definition="A property in Kotlin enums that lists all enum constants as a collection." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="984132488">
+                <value>
+                  <list>
+                    <Term value="package" definition="A namespace for organizing related Kotlin classes and files." />
+                    <Term value="class" definition="A blueprint for creating objects, defining properties and behaviors in Kotlin." />
+                    <Term value="variable" definition="A named storage for a value that can change during program execution." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1056877617">
+                <value>
+                  <list>
+                    <Term value="predicate" definition="A function that returns true or false for a given input, often used for filtering." />
+                    <Term value="Partition" definition="A function that splits a collection into two lists based on a predicate." />
+                    <Term value="pair" definition="A Kotlin class representing two associated values, accessible as first and second." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1267200805">
+                <value>
+                  <list>
+                    <Term value="flattened" definition="To convert a nested collection into a single-level collection by merging all inner elements." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1309473166">
+                <value>
+                  <list>
+                    <Term value="map" definition="A collection of key-value pairs, where each key is unique." />
+                    <Term value="set" definition="A collection of unique elements with no defined order." />
+                    <Term value="package" definition="A namespace that organizes related Kotlin classes and functions." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1350151427">
+                <value>
+                  <list>
+                    <Term value="package" definition="A namespace that organizes classes and functions in Kotlin or Java projects." />
+                    <Term value="class" definition="A blueprint for creating objects, encapsulating data and behavior in object-oriented programming." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1393630375">
+                <value>
+                  <list>
+                    <Term value="indices" definition="Positions of elements in a list, usually represented by integer numbers starting from zero." />
+                    <Term value="interface" definition="A contract that specifies a set of methods a class must implement." />
+                    <Term value="specification" definition="A detailed description of the behavior and operations provided by an interface or class." />
+                    <Term value="complexity" definition="A measure of the computational resources needed for an operation, often time or space." />
+                    <Term value="implementations" definition="The concrete code that fulfills the requirements of an interface or specification." />
+                    <Term value="JVM" definition="Java Virtual Machine, the runtime environment for executing Java and Kotlin bytecode." />
+                    <Term value="pointers" definition="Variables that store memory addresses, used to link nodes in data structures like linked lists." />
+                    <Term value="references" definition="Variables that refer to objects in memory, commonly used in object-oriented programming." />
+                    <Term value="singleton" definition="A design pattern ensuring a class has only one instance throughout the program." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1429063128">
+                <value>
+                  <list>
+                    <Term value="client-server architecture" definition="A software design pattern where clients request services and servers provide responses over a network." />
+                    <Term value="group-by" definition="An operation that organizes data into groups based on shared values of a specified attribute." />
+                    <Term value="application state" definition="The current data and status information maintained by an application during its execution." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1429063441">
+                <value>
+                  <list>
+                    <Term value="enum" definition="A special class representing a group of constant values." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1469688753">
+                <value>
+                  <list>
+                    <Term value="LinkedHashSet" definition="A Set implementation that preserves insertion order using a linked list and hash table." />
+                    <Term value="hash set" definition="A Set implementation using a hash table for fast lookup and insertion." />
+                    <Term value="singleton" definition="A design pattern where only one instance of a class exists in the program." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1565297444">
+                <value>
+                  <list>
+                    <Term value="extension function" definition="A function that adds new functionality to an existing class without modifying its source code." />
+                    <Term value="group by" definition="An operation that organizes elements into groups based on a specified property or key." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1592452177">
+                <value>
+                  <list>
+                    <Term value="map" definition="A collection that maps keys to values, with unique keys for each value." />
+                    <Term value="joinToString" definition="A function that concatenates collection elements into a single string with a separator." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1648489383">
+                <value>
+                  <list>
+                    <Term value="partition" definition="Splits a collection into two lists based on a given condition." />
+                    <Term value="shuffled" definition="Returns a new collection with elements in random order." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1651896805">
+                <value>
+                  <list>
+                    <Term value="function" definition="A reusable block of code that performs a specific task and can be called by name." />
+                    <Term value="package" definition="A namespace that organizes related Kotlin classes and functions together." />
+                    <Term value="class" definition="A blueprint for creating objects, encapsulating data and behavior in Kotlin." />
+                    <Term value="attribute" definition="A property or characteristic associated with a class or object in programming." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1697202808">
+                <value>
+                  <list>
+                    <Term value="client-server architecture" definition="A design pattern where client devices communicate with a central server to exchange data or services." />
+                    <Term value="application state" definition="The current data and status of an application, which may change during its execution." />
+                    <Term value="server" definition="A computer or software that provides services or resources to other computers, called clients." />
+                    <Term value="client" definition="A computer or software that requests and uses services provided by a server." />
+                    <Term value="animations" definition="Visual effects that create movement or transitions in a user interface." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1698952390">
+                <value>
+                  <list>
+                    <Term value="groupBy" definition="Kotlin function that groups elements of a collection by a specified key." />
+                    <Term value="flatMap" definition="Kotlin function that transforms each element to a collection and flattens the result into a single list." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1741761741">
+                <value>
+                  <list>
+                    <Term value="sequences" definition="An ordered collection of elements that can be iterated lazily, often used for efficient data processing." />
+                    <Term value="instances" definition="Concrete objects created from a class, holding specific data and behavior defined by that class." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1809312295">
+                <value>
+                  <list>
+                    <Term value="ArrayList" definition="A resizable array implementation of the List interface in Kotlin." />
+                    <Term value="LinkedHashSet" definition="A Set implementation that maintains insertion order of elements." />
+                    <Term value="HashSet" definition="A Set implementation that stores unique elements with no guaranteed order." />
+                    <Term value="LinkedHashMap" definition="A Map implementation that maintains the insertion order of entries." />
+                    <Term value="HashMap" definition="A Map implementation that stores key-value pairs with no guaranteed order." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1855599906">
+                <value>
+                  <list>
+                    <Term value="API" definition="A set of functions and protocols for building and interacting with software applications." />
+                    <Term value="Sequence" definition="A Kotlin interface representing a lazily evaluated collection of elements." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1904804740">
+                <value>
+                  <list>
+                    <Term value="map" definition="A collection of key-value pairs, where each key is unique." />
+                    <Term value="function" definition="A reusable block of code that performs a specific task and may return a value." />
+                    <Term value="package" definition="A namespace for organizing related Kotlin classes and functions." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1915926112">
+                <value>
+                  <list>
+                    <Term value="enum" definition="A special class for representing a group of constant values in Kotlin." />
+                    <Term value="state" definition="The current data or condition of an application at a specific moment in time." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1963499026">
+                <value>
+                  <list>
+                    <Term value="caches" definition="Temporary storage that speeds up data access, often used by browsers and applications." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="1977248820">
+                <value>
+                  <list>
+                    <Term value="main" definition="The entry point function in Kotlin where program execution begins." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="2006996712">
+                <value>
+                  <list>
+                    <Term value="standard library" definition="A collection of pre-written code and functions provided by a programming language." />
+                    <Term value="aggregation" definition="Combining multiple values from a collection into a single result, like sum or average." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="2063161788">
+                <value>
+                  <list>
+                    <Term value="collections" definition="Data structures that group multiple elements, such as lists, sets, or maps, for easier data manipulation." />
+                    <Term value="web application" definition="A software application that runs on a web server and is accessed through a web browser." />
+                  </list>
+                </value>
+              </entry>
+              <entry key="2132312403">
+                <value>
+                  <list>
+                    <Term value="enum class" definition="A special class in Kotlin used to define a set of constant values." />
+                    <Term value="entries" definition="A property in Kotlin enum classes that returns all enum constants as a list." />
+                  </list>
+                </value>
+              </entry>
+            </map>
+          </value>
+        </entry>
+      </map>
+    </terms>
+    <termsVersions>
+      <map>
+        <entry key="en" value="112" />
+      </map>
+    </termsVersions>
+  </component>
+</project>
